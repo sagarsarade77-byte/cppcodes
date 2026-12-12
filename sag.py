@@ -153,4 +153,14 @@ if show_time == 'Evening':
     print('Extra charges will be applied')
 
 
-a = input("enter a name:")
+
+tax_rate = 0.1
+
+def calculate_tax(price):
+    tax = price * tax_rate
+    return tax
+
+calculated_tax = calculate_tax(50)
+
+print(calculated_tax)
+print(tax_rate)
